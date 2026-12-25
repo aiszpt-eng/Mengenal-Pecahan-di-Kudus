@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"Mengenal pecahan di Kudus_atlas_1", frames: [[1319,360,565,61],[1698,95,283,83],[451,360,432,83],[566,190,583,83],[330,445,323,58],[524,505,108,83],[885,360,432,83],[1151,190,583,83],[655,445,321,58],[1608,483,157,83],[1170,275,449,83],[0,275,583,83],[978,445,320,58],[1825,423,185,83],[0,360,449,83],[585,275,583,83],[0,445,328,58],[1319,423,504,58],[406,505,116,83],[1736,180,227,83],[286,505,118,83],[1300,483,306,58],[1621,275,329,58],[0,505,151,83],[1886,335,160,83],[153,505,131,83],[0,0,813,72],[815,0,564,93],[1381,0,564,93],[0,74,564,93],[566,95,564,93],[1132,95,564,93],[0,169,564,93]]},
+		{name:"Mengenal pecahan di Kudus_atlas_1", frames: [[434,445,565,61],[1736,180,283,83],[902,360,432,83],[566,190,583,83],[1331,505,323,58],[1698,95,347,83],[1336,360,432,83],[1151,190,583,83],[0,530,318,58],[320,530,108,83],[0,445,432,83],[0,275,583,83],[1656,505,321,58],[1226,565,157,83],[0,360,449,83],[585,275,583,83],[434,508,320,58],[1770,350,185,83],[451,360,449,83],[1170,275,583,83],[1001,505,328,58],[1001,445,504,58],[1791,565,116,83],[1755,265,227,83],[1671,565,118,83],[756,565,306,58],[1507,445,329,58],[1385,565,151,83],[1064,565,160,83],[1538,565,131,83],[0,0,813,72],[815,0,564,93],[1381,0,564,93],[0,74,564,93],[566,95,564,93],[1132,95,564,93],[0,169,564,93]]},
 		{name:"Mengenal pecahan di Kudus_atlas_2", frames: [[0,722,804,332],[0,1056,1469,124],[806,722,937,134],[0,1182,1469,124],[0,1308,2012,83],[0,1393,2012,83],[806,858,839,83],[0,1563,1387,83],[0,1648,1287,83],[0,1478,1767,83],[1471,1047,254,254],[0,1733,328,240],[330,1733,813,72],[1145,1752,813,72],[330,1807,813,72],[1145,1826,813,72],[330,1881,813,72],[330,1955,813,72],[1145,1900,813,72],[1145,1974,813,72],[806,943,679,102],[1289,1648,679,102],[1282,0,679,102],[1282,104,679,102],[1282,208,679,102],[1282,312,679,102],[0,0,1280,720]]},
 		{name:"Mengenal pecahan di Kudus_atlas_3", frames: [[0,0,1280,720],[0,722,1280,720]]},
 		{name:"Mengenal pecahan di Kudus_atlas_4", frames: [[0,0,1280,720],[0,722,1280,720]]},
@@ -42,76 +42,110 @@ lib.ssMetadata = [
 
 
 
-(lib.CachedBmp_46 = function() {
+(lib.CachedBmp_51 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_45 = function() {
+(lib.CachedBmp_50 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_2"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_44 = function() {
-	this.initialize(img.CachedBmp_44);
+(lib.CachedBmp_49 = function() {
+	this.initialize(img.CachedBmp_49);
 }).prototype = p = new cjs.Bitmap();
 p.nominalBounds = new cjs.Rectangle(0,0,3729,194);
 
 
-(lib.CachedBmp_43 = function() {
+(lib.CachedBmp_48 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_2"]);
+	this.gotoAndStop(1);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.CachedBmp_46 = function() {
+	this.initialize(ss["Mengenal pecahan di Kudus_atlas_2"]);
+	this.gotoAndStop(2);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.CachedBmp_45 = function() {
+	this.initialize(img.CachedBmp_45);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,2947,1040);
+
+
+(lib.CachedBmp_44 = function() {
+	this.initialize(ss["Mengenal pecahan di Kudus_atlas_2"]);
+	this.gotoAndStop(3);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.CachedBmp_47 = function() {
+	this.initialize(img.CachedBmp_47);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,2280,777);
+
+
+(lib.CachedBmp_42 = function() {
+	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_41 = function() {
-	this.initialize(ss["Mengenal pecahan di Kudus_atlas_2"]);
+	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_40 = function() {
-	this.initialize(img.CachedBmp_40);
-}).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,2947,1040);
-
-
-(lib.CachedBmp_39 = function() {
-	this.initialize(ss["Mengenal pecahan di Kudus_atlas_2"]);
+	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.CachedBmp_42 = function() {
-	this.initialize(img.CachedBmp_42);
+(lib.CachedBmp_39 = function() {
+	this.initialize(img.CachedBmp_39);
 }).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,2280,777);
+p.nominalBounds = new cjs.Rectangle(0,0,2882,242);
+
+
+(lib.CachedBmp_38 = function() {
+	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
+	this.gotoAndStop(4);
+}).prototype = p = new cjs.Sprite();
+
 
 
 (lib.CachedBmp_37 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(1);
+	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_36 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(2);
+	this.gotoAndStop(6);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_35 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(3);
+	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -119,33 +153,33 @@ p.nominalBounds = new cjs.Rectangle(0,0,2280,777);
 (lib.CachedBmp_34 = function() {
 	this.initialize(img.CachedBmp_34);
 }).prototype = p = new cjs.Bitmap();
-p.nominalBounds = new cjs.Rectangle(0,0,2882,242);
+p.nominalBounds = new cjs.Rectangle(0,0,2990,148);
 
 
 (lib.CachedBmp_33 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(4);
+	this.gotoAndStop(8);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_32 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(5);
+	this.gotoAndStop(9);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_31 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(6);
+	this.gotoAndStop(10);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_30 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(7);
+	this.gotoAndStop(11);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -158,28 +192,28 @@ p.nominalBounds = new cjs.Rectangle(0,0,2666,163);
 
 (lib.CachedBmp_28 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(8);
+	this.gotoAndStop(12);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_27 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(9);
+	this.gotoAndStop(13);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_26 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(10);
+	this.gotoAndStop(14);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_25 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(11);
+	this.gotoAndStop(15);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -193,28 +227,28 @@ p.nominalBounds = new cjs.Rectangle(0,0,2666,163);
 
 (lib.CachedBmp_23 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(12);
+	this.gotoAndStop(16);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_22 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(13);
+	this.gotoAndStop(17);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_21 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(14);
+	this.gotoAndStop(18);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_20 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(15);
+	this.gotoAndStop(19);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -228,7 +262,7 @@ p.nominalBounds = new cjs.Rectangle(0,0,2666,163);
 
 (lib.CachedBmp_18 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(16);
+	this.gotoAndStop(20);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -262,28 +296,28 @@ p.nominalBounds = new cjs.Rectangle(0,0,2992,83);
 
 (lib.CachedBmp_13 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(17);
+	this.gotoAndStop(21);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_12 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(18);
+	this.gotoAndStop(22);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_11 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(19);
+	this.gotoAndStop(23);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_10 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(20);
+	this.gotoAndStop(24);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -297,35 +331,35 @@ p.nominalBounds = new cjs.Rectangle(0,0,2992,83);
 
 (lib.CachedBmp_8 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(21);
+	this.gotoAndStop(25);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_7 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(22);
+	this.gotoAndStop(26);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_6 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(23);
+	this.gotoAndStop(27);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_5 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(24);
+	this.gotoAndStop(28);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.CachedBmp_4 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(25);
+	this.gotoAndStop(29);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -563,7 +597,7 @@ p.nominalBounds = new cjs.Rectangle(0,0,2048,2104);
 
 (lib.opsi_c_uppngcopy4 = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(26);
+	this.gotoAndStop(30);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -619,35 +653,35 @@ p.nominalBounds = new cjs.Rectangle(0,0,2048,2104);
 
 (lib.Playfulrighttrianglelearningsticker = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(27);
+	this.gotoAndStop(31);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.PythagorasineverydayIndonesianlife = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(28);
+	this.gotoAndStop(32);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Pythagoreantrianglesidelengthlesson = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(29);
+	this.gotoAndStop(33);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.Pythagoreantriplestickerbutton = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(30);
+	this.gotoAndStop(34);
 }).prototype = p = new cjs.Sprite();
 
 
 
 (lib.RightTriangleCheckSticker = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(31);
+	this.gotoAndStop(35);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -689,7 +723,7 @@ p.nominalBounds = new cjs.Rectangle(0,0,2048,2104);
 
 (lib.TemukanTeoremainbluetones = function() {
 	this.initialize(ss["Mengenal pecahan di Kudus_atlas_1"]);
-	this.gotoAndStop(32);
+	this.gotoAndStop(36);
 }).prototype = p = new cjs.Sprite();
 
 
@@ -1522,10 +1556,10 @@ if (reversed == null) { reversed = false; }
 	this.txtVolume.parent = this;
 	this.txtVolume.setTransform(-0.4,31.35);
 
-	this.instance = new lib.CachedBmp_46();
+	this.instance = new lib.CachedBmp_51();
 	this.instance.setTransform(-145.55,-72.55,0.5,0.5);
 
-	this.instance_1 = new lib.CachedBmp_45();
+	this.instance_1 = new lib.CachedBmp_50();
 	this.instance_1.setTransform(-204.95,-83,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance},{t:this.txtVolume},{t:this.btnMusikOn},{t:this.btnMusikOff},{t:this.btnVolumeMinus},{t:this.btnVolumePlus}]}).wait(1));
@@ -1736,6 +1770,11 @@ if (reversed == null) { reversed = false; }
 	this.instance_17 = new lib.evaluasi();
 	this.instance_17.setTransform(0,0,1.3185,1.1482);
 
+	this.lanjut1 = new lib.lanjut3();
+	this.lanjut1.name = "lanjut1";
+	this.lanjut1.setTransform(833.5,625.45);
+	new cjs.ButtonHelper(this.lanjut1, 0, 1, 1);
+
 	this.instance_18 = new lib.CachedBmp_7();
 	this.instance_18.setTransform(756,50.05,0.5,0.5);
 
@@ -1762,6 +1801,11 @@ if (reversed == null) { reversed = false; }
 
 	this.instance_26 = new lib.soalpngcopy2();
 	this.instance_26.setTransform(2,0,1.302,1.1111);
+
+	this.lanjut2 = new lib.lanjut3();
+	this.lanjut2.name = "lanjut2";
+	this.lanjut2.setTransform(838.75,625.2);
+	new cjs.ButtonHelper(this.lanjut2, 0, 1, 1);
 
 	this.instance_27 = new lib.CachedBmp_12();
 	this.instance_27.setTransform(217.8,488,0.5,0.5);
@@ -1790,115 +1834,139 @@ if (reversed == null) { reversed = false; }
 	this.instance_35 = new lib.soalpngcopy3();
 	this.instance_35.setTransform(-4,0,1.25,1.1111);
 
-	this.instance_36 = new lib.lanjut3();
-	this.instance_36.setTransform(856.8,674.4);
-	new cjs.ButtonHelper(this.instance_36, 0, 1, 1);
+	this.lanjut3 = new lib.lanjut3();
+	this.lanjut3.name = "lanjut3";
+	this.lanjut3.setTransform(856.8,674.4);
+	new cjs.ButtonHelper(this.lanjut3, 0, 1, 1);
 
-	this.instance_37 = new lib.CachedBmp_17();
-	this.instance_37.setTransform(115.35,560.5,0.5,0.5);
+	this.instance_36 = new lib.CachedBmp_17();
+	this.instance_36.setTransform(115.35,560.5,0.5,0.5);
 
-	this.instance_38 = new lib.CachedBmp_16();
-	this.instance_38.setTransform(-24.55,429.35,0.5,0.5);
+	this.instance_37 = new lib.CachedBmp_16();
+	this.instance_37.setTransform(-24.55,429.35,0.5,0.5);
 
-	this.instance_39 = new lib.CachedBmp_15();
-	this.instance_39.setTransform(176,315.65,0.5,0.5);
+	this.instance_38 = new lib.CachedBmp_15();
+	this.instance_38.setTransform(176,315.65,0.5,0.5);
 
-	this.instance_40 = new lib.opsi_c_uppngcopy();
-	this.instance_40.setTransform(75,528,1.2968,1.3889);
+	this.instance_39 = new lib.opsi_c_uppngcopy();
+	this.instance_39.setTransform(75,528,1.2968,1.3889);
 
-	this.instance_41 = new lib.opsi_b_uppngcopy();
-	this.instance_41.setTransform(75,407,1.2968,1.3889);
+	this.instance_40 = new lib.opsi_b_uppngcopy();
+	this.instance_40.setTransform(75,407,1.2968,1.3889);
 
-	this.instance_42 = new lib.opsi_a_uppngcopy();
-	this.instance_42.setTransform(75,287,1.2968,1.3889);
+	this.instance_41 = new lib.opsi_a_uppngcopy();
+	this.instance_41.setTransform(75,287,1.2968,1.3889);
 
-	this.instance_43 = new lib.CachedBmp_14();
-	this.instance_43.setTransform(98.25,186.1,0.5,0.5);
+	this.instance_42 = new lib.CachedBmp_14();
+	this.instance_42.setTransform(98.25,186.1,0.5,0.5);
 
-	this.instance_44 = new lib.CachedBmp_13();
-	this.instance_44.setTransform(668.7,93.85,0.5,0.5);
+	this.instance_43 = new lib.CachedBmp_13();
+	this.instance_43.setTransform(668.7,93.85,0.5,0.5);
 
-	this.instance_45 = new lib.soalpngcopy();
-	this.instance_45.setTransform(42,48,1.25,1.1111);
+	this.instance_44 = new lib.soalpngcopy();
+	this.instance_44.setTransform(42,48,1.25,1.1111);
 
-	this.instance_46 = new lib.lanjut4();
-	this.instance_46.setTransform(823.8,672.4);
-	new cjs.ButtonHelper(this.instance_46, 0, 1, 1);
+	this.lanjut4 = new lib.lanjut4();
+	this.lanjut4.name = "lanjut4";
+	this.lanjut4.setTransform(823.8,672.4);
+	new cjs.ButtonHelper(this.lanjut4, 0, 1, 1);
 
-	this.instance_47 = new lib.CachedBmp_22();
-	this.instance_47.setTransform(157.7,522.95,0.5,0.5);
+	this.instance_45 = new lib.CachedBmp_22();
+	this.instance_45.setTransform(157.7,522.95,0.5,0.5);
 
-	this.instance_48 = new lib.CachedBmp_21();
-	this.instance_48.setTransform(157.7,400.45,0.5,0.5);
+	this.instance_46 = new lib.CachedBmp_21();
+	this.instance_46.setTransform(157.7,400.45,0.5,0.5);
 
-	this.instance_49 = new lib.CachedBmp_20();
-	this.instance_49.setTransform(157.7,283.2,0.5,0.5);
+	this.instance_47 = new lib.CachedBmp_20();
+	this.instance_47.setTransform(157.7,283.2,0.5,0.5);
 
-	this.instance_50 = new lib.CachedBmp_19();
-	this.instance_50.setTransform(103.35,162.4,0.5,0.5);
+	this.instance_48 = new lib.CachedBmp_19();
+	this.instance_48.setTransform(103.35,162.4,0.5,0.5);
 
-	this.instance_51 = new lib.CachedBmp_18();
-	this.instance_51.setTransform(733.45,98.6,0.5,0.5);
+	this.instance_49 = new lib.CachedBmp_18();
+	this.instance_49.setTransform(733.45,98.6,0.5,0.5);
 
-	this.instance_52 = new lib.lanjut5();
-	this.instance_52.setTransform(823.8,652.4);
-	new cjs.ButtonHelper(this.instance_52, 0, 1, 1);
+	this.lanjut5 = new lib.lanjut5();
+	this.lanjut5.name = "lanjut5";
+	this.lanjut5.setTransform(852.25,637.85);
+	new cjs.ButtonHelper(this.lanjut5, 0, 1, 1);
 
-	this.instance_53 = new lib.CachedBmp_27();
-	this.instance_53.setTransform(155.7,505.25,0.5,0.5);
+	this.instance_50 = new lib.CachedBmp_27();
+	this.instance_50.setTransform(184.15,490.7,0.5,0.5);
 
-	this.instance_54 = new lib.CachedBmp_26();
-	this.instance_54.setTransform(155.7,377.65,0.5,0.5);
+	this.instance_51 = new lib.CachedBmp_26();
+	this.instance_51.setTransform(184.15,363.1,0.5,0.5);
 
-	this.instance_55 = new lib.CachedBmp_25();
-	this.instance_55.setTransform(155.7,248.25,0.5,0.5);
+	this.instance_52 = new lib.CachedBmp_25();
+	this.instance_52.setTransform(184.15,233.7,0.5,0.5);
 
-	this.instance_56 = new lib.CachedBmp_24();
-	this.instance_56.setTransform(86,158,0.5,0.5);
+	this.instance_53 = new lib.CachedBmp_24();
+	this.instance_53.setTransform(114.45,143.45,0.5,0.5);
 
-	this.instance_57 = new lib.CachedBmp_23();
-	this.instance_57.setTransform(673.05,104.85,0.5,0.5);
+	this.instance_54 = new lib.CachedBmp_23();
+	this.instance_54.setTransform(701.5,90.3,0.5,0.5);
 
-	this.instance_58 = new lib.lanjut6();
-	this.instance_58.setTransform(796.8,665.4);
-	new cjs.ButtonHelper(this.instance_58, 0, 1, 1);
+	this.lanjut6 = new lib.lanjut6();
+	this.lanjut6.name = "lanjut6";
+	this.lanjut6.setTransform(796.8,665.4);
+	new cjs.ButtonHelper(this.lanjut6, 0, 1, 1);
 
-	this.instance_59 = new lib.CachedBmp_32();
-	this.instance_59.setTransform(162.2,505.25,0.5,0.5);
+	this.instance_55 = new lib.CachedBmp_32();
+	this.instance_55.setTransform(162.2,505.25,0.5,0.5);
 
-	this.instance_60 = new lib.CachedBmp_31();
-	this.instance_60.setTransform(162.2,382.55,0.5,0.5);
+	this.instance_56 = new lib.CachedBmp_31();
+	this.instance_56.setTransform(162.2,382.55,0.5,0.5);
 
-	this.instance_61 = new lib.CachedBmp_30();
-	this.instance_61.setTransform(162.2,254.25,0.5,0.5);
+	this.instance_57 = new lib.CachedBmp_30();
+	this.instance_57.setTransform(162.2,254.25,0.5,0.5);
 
-	this.instance_62 = new lib.CachedBmp_29();
-	this.instance_62.setTransform(83.25,146.75,0.5,0.5);
+	this.instance_58 = new lib.CachedBmp_29();
+	this.instance_58.setTransform(83.25,146.75,0.5,0.5);
 
-	this.instance_63 = new lib.CachedBmp_28();
-	this.instance_63.setTransform(751.4,104.85,0.5,0.5);
+	this.instance_59 = new lib.CachedBmp_28();
+	this.instance_59.setTransform(751.4,104.85,0.5,0.5);
 
-	this.instance_64 = new lib.lanjut8();
-	this.instance_64.setTransform(823.8,669.4);
-	new cjs.ButtonHelper(this.instance_64, 0, 1, 1);
+	this.lanjut7 = new lib.lanjut6();
+	this.lanjut7.name = "lanjut7";
+	this.lanjut7.setTransform(796.8,665.4);
+	new cjs.ButtonHelper(this.lanjut7, 0, 1, 1);
 
-	this.instance_65 = new lib.CachedBmp_37();
-	this.instance_65.setTransform(159.55,532,0.5,0.5);
+	this.instance_60 = new lib.CachedBmp_37();
+	this.instance_60.setTransform(162.2,505.25,0.5,0.5);
 
-	this.instance_66 = new lib.CachedBmp_36();
-	this.instance_66.setTransform(159.55,420.9,0.5,0.5);
+	this.instance_61 = new lib.CachedBmp_36();
+	this.instance_61.setTransform(162.2,382.55,0.5,0.5);
 
-	this.instance_67 = new lib.CachedBmp_35();
-	this.instance_67.setTransform(159.55,318.85,0.5,0.5);
+	this.instance_62 = new lib.CachedBmp_35();
+	this.instance_62.setTransform(162.2,254.25,0.5,0.5);
 
-	this.instance_68 = new lib.CachedBmp_34();
-	this.instance_68.setTransform(56,155.15,0.5,0.5);
+	this.instance_63 = new lib.CachedBmp_34();
+	this.instance_63.setTransform(83.25,146.75,0.5,0.5);
 
-	this.instance_69 = new lib.CachedBmp_33();
-	this.instance_69.setTransform(680.95,98.75,0.5,0.5);
+	this.instance_64 = new lib.CachedBmp_33();
+	this.instance_64.setTransform(752.2,104.85,0.5,0.5);
 
-	this.instance_70 = new lib.hasil();
-	this.instance_70.setTransform(986,206,1.725,1.725);
+	this.instance_65 = new lib.lanjut8();
+	this.instance_65.setTransform(823.8,669.4);
+	new cjs.ButtonHelper(this.instance_65, 0, 1, 1);
+
+	this.instance_66 = new lib.CachedBmp_42();
+	this.instance_66.setTransform(159.55,532,0.5,0.5);
+
+	this.instance_67 = new lib.CachedBmp_41();
+	this.instance_67.setTransform(159.55,420.9,0.5,0.5);
+
+	this.instance_68 = new lib.CachedBmp_40();
+	this.instance_68.setTransform(159.55,318.85,0.5,0.5);
+
+	this.instance_69 = new lib.CachedBmp_39();
+	this.instance_69.setTransform(56,155.15,0.5,0.5);
+
+	this.instance_70 = new lib.CachedBmp_38();
+	this.instance_70.setTransform(680.95,98.75,0.5,0.5);
+
+	this.instance_71 = new lib.hasil();
+	this.instance_71.setTransform(986,206,1.725,1.725);
 
 	this.txtpesan = new cjs.Text("", "30px 'Matcha Squishy'", "#F95C71");
 	this.txtpesan.name = "txtpesan";
@@ -1927,7 +1995,7 @@ if (reversed == null) { reversed = false; }
 	this.text.parent = this;
 	this.text.setTransform(110,201.15);
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.btn_next},{t:this.instance_1}]},9).to({state:[{t:this.instance_3},{t:this.instance_2},{t:this.mengenalpecahan},{t:this.pecahansenilai},{t:this.membandingkan},{t:this.penjumlahan},{t:this.perkalian},{t:this.penerapan}]},10).to({state:[{t:this.next1}]},1).to({state:[{t:this.instance_5},{t:this.instance_4},{t:this.next2}]},1).to({state:[{t:this.instance_7},{t:this.instance_6},{t:this.next3}]},1).to({state:[{t:this.instance_10},{t:this.instance_9},{t:this.instance_8}]},1).to({state:[{t:this.instance_13},{t:this.instance_12},{t:this.instance_11}]},1).to({state:[{t:this.instance_15},{t:this.instance_14}]},1).to({state:[{t:this.tonton}]},1).to({state:[]},1).to({state:[{t:this.instance_17},{t:this.instance_16}]},1).to({state:[{t:this.instance_26},{t:this.instance_25},{t:this.instance_24},{t:this.instance_23},{t:this.instance_22},{t:this.instance_21},{t:this.instance_20},{t:this.instance_19},{t:this.instance_18}]},1).to({state:[{t:this.instance_35},{t:this.instance_34},{t:this.instance_33},{t:this.instance_32},{t:this.instance_31},{t:this.instance_30},{t:this.instance_29},{t:this.instance_28},{t:this.instance_27}]},1).to({state:[{t:this.instance_45},{t:this.instance_44},{t:this.instance_43},{t:this.instance_42,p:{scaleX:1.2968,x:75,y:287}},{t:this.instance_41,p:{scaleX:1.2968,x:75,y:407}},{t:this.instance_40,p:{scaleX:1.2968,x:75,y:528}},{t:this.instance_39},{t:this.instance_38},{t:this.instance_37},{t:this.instance_36}]},1).to({state:[{t:this.instance_45},{t:this.instance_51},{t:this.instance_50},{t:this.instance_42,p:{scaleX:1.23,x:56,y:251}},{t:this.instance_41,p:{scaleX:1.23,x:56,y:370}},{t:this.instance_40,p:{scaleX:1.23,x:56,y:497}},{t:this.instance_49},{t:this.instance_48},{t:this.instance_47},{t:this.instance_46}]},1).to({state:[{t:this.instance_45},{t:this.instance_57},{t:this.instance_56},{t:this.instance_42,p:{scaleX:1.23,x:56,y:220}},{t:this.instance_41,p:{scaleX:1.23,x:56,y:350}},{t:this.instance_40,p:{scaleX:1.23,x:55,y:480}},{t:this.instance_55},{t:this.instance_54},{t:this.instance_53},{t:this.instance_52}]},1).to({state:[{t:this.instance_45},{t:this.instance_63},{t:this.instance_62},{t:this.instance_42,p:{scaleX:1.23,x:56,y:241}},{t:this.instance_41,p:{scaleX:1.23,x:56,y:359}},{t:this.instance_40,p:{scaleX:1.23,x:56,y:480}},{t:this.instance_61},{t:this.instance_60},{t:this.instance_59},{t:this.instance_58}]},2).to({state:[{t:this.instance_45},{t:this.instance_69},{t:this.instance_68},{t:this.instance_42,p:{scaleX:1.23,x:56,y:290}},{t:this.instance_41,p:{scaleX:1.23,x:56,y:395}},{t:this.instance_40,p:{scaleX:1.23,x:56,y:508}},{t:this.instance_67},{t:this.instance_66},{t:this.instance_65},{t:this.instance_64}]},1).to({state:[{t:this.text},{t:this.txtnilai},{t:this.txtbenar},{t:this.txtpesan},{t:this.instance_70}]},1).to({state:[]},1).wait(21));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.btn_next},{t:this.instance_1}]},9).to({state:[{t:this.instance_3},{t:this.instance_2},{t:this.mengenalpecahan},{t:this.pecahansenilai},{t:this.membandingkan},{t:this.penjumlahan},{t:this.perkalian},{t:this.penerapan}]},10).to({state:[{t:this.next1}]},1).to({state:[{t:this.instance_5},{t:this.instance_4},{t:this.next2}]},1).to({state:[{t:this.instance_7},{t:this.instance_6},{t:this.next3}]},1).to({state:[{t:this.instance_10},{t:this.instance_9},{t:this.instance_8}]},1).to({state:[{t:this.instance_13},{t:this.instance_12},{t:this.instance_11}]},1).to({state:[{t:this.instance_15},{t:this.instance_14}]},1).to({state:[{t:this.tonton}]},1).to({state:[]},1).to({state:[{t:this.instance_17},{t:this.instance_16}]},1).to({state:[{t:this.instance_26},{t:this.instance_25},{t:this.instance_24},{t:this.instance_23},{t:this.instance_22},{t:this.instance_21},{t:this.instance_20},{t:this.instance_19},{t:this.instance_18},{t:this.lanjut1}]},1).to({state:[{t:this.instance_35},{t:this.instance_34},{t:this.instance_33},{t:this.instance_32},{t:this.instance_31},{t:this.instance_30},{t:this.instance_29},{t:this.instance_28},{t:this.instance_27},{t:this.lanjut2}]},1).to({state:[{t:this.instance_44,p:{x:42,y:48}},{t:this.instance_43},{t:this.instance_42},{t:this.instance_41,p:{scaleX:1.2968,x:75,y:287}},{t:this.instance_40,p:{scaleX:1.2968,x:75,y:407}},{t:this.instance_39,p:{scaleX:1.2968,x:75,y:528}},{t:this.instance_38},{t:this.instance_37},{t:this.instance_36},{t:this.lanjut3}]},1).to({state:[{t:this.instance_44,p:{x:42,y:48}},{t:this.instance_49},{t:this.instance_48},{t:this.instance_41,p:{scaleX:1.23,x:56,y:251}},{t:this.instance_40,p:{scaleX:1.23,x:56,y:370}},{t:this.instance_39,p:{scaleX:1.23,x:56,y:497}},{t:this.instance_47},{t:this.instance_46},{t:this.instance_45},{t:this.lanjut4}]},1).to({state:[{t:this.instance_44,p:{x:70,y:33}},{t:this.instance_54},{t:this.instance_53},{t:this.instance_41,p:{scaleX:1.23,x:84,y:205}},{t:this.instance_40,p:{scaleX:1.23,x:84,y:335}},{t:this.instance_39,p:{scaleX:1.23,x:83,y:465}},{t:this.instance_52},{t:this.instance_51},{t:this.instance_50},{t:this.lanjut5}]},1).to({state:[{t:this.instance_44,p:{x:42,y:48}},{t:this.instance_59},{t:this.instance_58},{t:this.instance_41,p:{scaleX:1.23,x:56,y:241}},{t:this.instance_40,p:{scaleX:1.23,x:56,y:359}},{t:this.instance_39,p:{scaleX:1.23,x:56,y:480}},{t:this.instance_57},{t:this.instance_56},{t:this.instance_55},{t:this.lanjut6}]},1).to({state:[{t:this.instance_44,p:{x:42,y:48}},{t:this.instance_64},{t:this.instance_63},{t:this.instance_41,p:{scaleX:1.23,x:56,y:241}},{t:this.instance_40,p:{scaleX:1.23,x:56,y:359}},{t:this.instance_39,p:{scaleX:1.23,x:56,y:480}},{t:this.instance_62},{t:this.instance_61},{t:this.instance_60},{t:this.lanjut7}]},1).to({state:[{t:this.instance_44,p:{x:42,y:48}},{t:this.instance_70},{t:this.instance_69},{t:this.instance_41,p:{scaleX:1.23,x:56,y:290}},{t:this.instance_40,p:{scaleX:1.23,x:56,y:395}},{t:this.instance_39,p:{scaleX:1.23,x:56,y:508}},{t:this.instance_68},{t:this.instance_67},{t:this.instance_66},{t:this.instance_65}]},1).to({state:[{t:this.text},{t:this.txtnilai},{t:this.txtbenar},{t:this.txtpesan},{t:this.instance_71}]},1).to({state:[]},1).wait(21));
 
 	// isi
 	this.shape = new cjs.Shape();
@@ -1938,53 +2006,53 @@ if (reversed == null) { reversed = false; }
 	this.shape_1.graphics.f("#FAE479").s().p("EiEOAKRIAA0iMEIdAAAIAAUig");
 	this.shape_1.setTransform(850.4,789.55);
 
-	this.instance_71 = new lib.CachedBmp_39();
-	this.instance_71.setTransform(290.8,228.05,0.5,0.5);
+	this.instance_72 = new lib.CachedBmp_44();
+	this.instance_72.setTransform(290.8,228.05,0.5,0.5);
 
-	this.instance_72 = new lib.CachedBmp_42();
-	this.instance_72.setTransform(70.45,137.8,0.5,0.5);
+	this.instance_73 = new lib.CachedBmp_47();
+	this.instance_73.setTransform(70.45,137.8,0.5,0.5);
 
-	this.instance_73 = new lib.CachedBmp_41();
-	this.instance_73.setTransform(86,81.95,0.5,0.5);
+	this.instance_74 = new lib.CachedBmp_46();
+	this.instance_74.setTransform(86,81.95,0.5,0.5);
 
-	this.instance_74 = new lib.CachedBmp_40();
-	this.instance_74.setTransform(95.65,174.8,0.5,0.5);
+	this.instance_75 = new lib.CachedBmp_45();
+	this.instance_75.setTransform(95.65,174.8,0.5,0.5);
 
-	this.instance_75 = new lib.Bitmap41();
-	this.instance_75.setTransform(0,0,0.8956,0.8956);
+	this.instance_76 = new lib.Bitmap41();
+	this.instance_76.setTransform(0,0,0.8956,0.8956);
 
-	this.instance_76 = new lib.CachedBmp_43();
-	this.instance_76.setTransform(290.8,228.05,0.5,0.5);
+	this.instance_77 = new lib.CachedBmp_48();
+	this.instance_77.setTransform(290.8,228.05,0.5,0.5);
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.shape_1},{t:this.shape}]},27).to({state:[{t:this.shape}]},1).to({state:[{t:this.instance_72},{t:this.instance_71}]},3).to({state:[{t:this.instance_74},{t:this.instance_73}]},6).to({state:[{t:this.instance_75}]},1).to({state:[{t:this.instance_72},{t:this.instance_76}]},3).to({state:[]},1).wait(17));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[]}).to({state:[{t:this.shape_1},{t:this.shape}]},27).to({state:[{t:this.shape}]},1).to({state:[{t:this.instance_73},{t:this.instance_72}]},3).to({state:[{t:this.instance_75},{t:this.instance_74}]},6).to({state:[{t:this.instance_76}]},1).to({state:[{t:this.instance_73},{t:this.instance_77}]},3).to({state:[]},1).wait(17));
 
 	// background
-	this.instance_77 = new lib.bacground();
-	this.instance_77.setTransform(3,0,0.9977,0.9213);
+	this.instance_78 = new lib.bacground();
+	this.instance_78.setTransform(3,0,0.9977,0.9213);
 
-	this.instance_78 = new lib.backgroundisi();
-	this.instance_78.setTransform(-91,-162,1.3916,1.4874);
-	this.instance_78._off = true;
+	this.instance_79 = new lib.backgroundisi();
+	this.instance_79.setTransform(-91,-162,1.3916,1.4874);
+	this.instance_79._off = true;
 
-	this.instance_79 = new lib.Bitmap61();
-	this.instance_79.setTransform(105,148,0.4676,0.4676);
+	this.instance_80 = new lib.Bitmap61();
+	this.instance_80.setTransform(105,148,0.4676,0.4676);
 
-	this.instance_80 = new lib.Bitmap59();
-	this.instance_80.setTransform(1005,148,0.5007,0.5007);
+	this.instance_81 = new lib.Bitmap59();
+	this.instance_81.setTransform(1005,148,0.5007,0.5007);
 
 	this.mulaigame = new lib.mulaigame();
 	this.mulaigame.name = "mulaigame";
 	this.mulaigame.setTransform(845.6,571.2);
 	new cjs.ButtonHelper(this.mulaigame, 0, 1, 2);
 
-	this.instance_81 = new lib.CachedBmp_44();
-	this.instance_81.setTransform(-113.85,46.85,0.5,0.5);
+	this.instance_82 = new lib.CachedBmp_49();
+	this.instance_82.setTransform(-113.85,46.85,0.5,0.5);
 
-	this.instance_82 = new lib.Bitmap55();
-	this.instance_82.setTransform(701,191,1.128,1.128);
+	this.instance_83 = new lib.Bitmap55();
+	this.instance_83.setTransform(701,191,1.128,1.128);
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_77}]}).to({state:[{t:this.instance_78}]},9).to({state:[{t:this.instance_78}]},10).to({state:[{t:this.instance_78}]},1).to({state:[{t:this.instance_78}]},1).to({state:[{t:this.instance_78}]},5).to({state:[{t:this.instance_78},{t:this.instance_82},{t:this.instance_81},{t:this.mulaigame},{t:this.instance_80},{t:this.instance_79}]},1).to({state:[{t:this.instance_78}]},1).to({state:[{t:this.instance_78}]},10).to({state:[{t:this.instance_78}]},3).to({state:[]},1).wait(17));
-	this.timeline.addTween(cjs.Tween.get(this.instance_78).wait(9).to({_off:false},0).wait(10).to({scaleX:1.4747,scaleY:1.7018,x:-147,y:-210},0).wait(1).to({scaleX:1.5773,scaleY:1.6306,x:-209,y:-213},0).wait(1).to({scaleY:1.7098,y:-241},0).wait(5).to({scaleY:1.6306,x:-148,y:-122},0).wait(1).to({scaleX:1.6482,scaleY:1.5317,x:0,y:0},0).wait(1).to({scaleY:1.6504,y:-43},0).wait(13).to({scaleX:1.25,scaleY:1.0376,y:0},0).to({_off:true},1).wait(17));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_78}]}).to({state:[{t:this.instance_79}]},9).to({state:[{t:this.instance_79}]},10).to({state:[{t:this.instance_79}]},1).to({state:[{t:this.instance_79}]},1).to({state:[{t:this.instance_79}]},5).to({state:[{t:this.instance_79},{t:this.instance_83},{t:this.instance_82},{t:this.mulaigame},{t:this.instance_81},{t:this.instance_80}]},1).to({state:[{t:this.instance_79}]},1).to({state:[{t:this.instance_79}]},10).to({state:[{t:this.instance_79}]},3).to({state:[]},1).wait(17));
+	this.timeline.addTween(cjs.Tween.get(this.instance_79).wait(9).to({_off:false},0).wait(10).to({scaleX:1.4747,scaleY:1.7018,x:-147,y:-210},0).wait(1).to({scaleX:1.5773,scaleY:1.6306,x:-209,y:-213},0).wait(1).to({scaleY:1.7098,y:-241},0).wait(5).to({scaleY:1.6306,x:-148,y:-122},0).wait(1).to({scaleX:1.6482,scaleY:1.5317,x:0,y:0},0).wait(1).to({scaleY:1.6504,y:-43},0).wait(13).to({scaleX:1.25,scaleY:1.0376,y:0},0).to({_off:true},1).wait(17));
 
 	this._renderFirstFrame();
 
@@ -2031,25 +2099,24 @@ if (reversed == null) { reversed = false; }
 		    var LINK_VIDEO = "https://youtu.be/zrH-88wjJz0?si=xRXAWl8kKk3fWAYW";
 		    var LINK_GAME = "https://quiz.zep.us/id/play/5gzRnj";
 		    var FILE_MUSIK = "sounds/bgm.mp3";
-		    // FLA sumber hanya memiliki 7 soal unik; frame 35 masih sama dengan frame 34.
-		    // Jika frame 35 sudah diedit menjadi soal 7 (kunci B), ubah false menjadi true.
-		    // Soal 7 tambahan memakai frame 35 setelah soal 6 di frame 36.
-		    var SOAL_7_SUDAH_DIEDIT = false;
-		    var semuaFrame = [30,31,32,33,34,36,35,37];
-		    var semuaKunci = ["B","A","C","A","A","C","B","B"];
-		    var frameSoal = SOAL_7_SUDAH_DIEDIT ? semuaFrame : [30,31,32,33,34,36,37];
-		    var kunci = SOAL_7_SUDAH_DIEDIT ? semuaKunci : ["B","A","C","A","A","C","B"];
+		    // Semua 8 soal unik sudah tersedia pada RECOVER FLA, berurutan.
+		    var frameSoal = [30,31,32,33,34,35,36,37];
+		    // Soal 7: (18/5 × 5/12) ÷ 3 = 1/2 hektar (C).
+		    // Soal 4/8 memakai pecahan campuran (besar-kecil ukuran angka pada teks FLA).
+		    var kunci = ["B","A","C","A","A","C","C","B"];
 		    var jawaban = [];
-		    var halaman = 1;
+		    var EFEK_KEDUT_JIKA_1_FRAME = true;
+		    var stageAktif = null;
 		    var overlay = new createjs.Container();
 		    konten.addChild(overlay);
 		
-		    // 2. FUNGSI KLIK, TEKS, DAN TOMBOL
+		    // 2. FUNGSI KLIK DAN TOMBOL ASLI
 		    function klik(a, fn) {
 		        var s = new createjs.Shape();
 		        var hit = new createjs.Shape();
 		        s.x = a[0]; s.y = a[1];
-		        // HitArea tidak dirender pada layar.
+		        // Area transparan tepat di atas aset asli, tanpa gambar tombol tambahan.
+		        s.graphics.beginFill("rgba(0,0,0,0)").drawRect(0,0,a[2],a[3]);
 		        hit.graphics.beginFill("#000").drawRect(0, 0, a[2], a[3]);
 		        s.hitArea = hit;
 		        s.cursor = "pointer";
@@ -2057,20 +2124,76 @@ if (reversed == null) { reversed = false; }
 		        overlay.addChild(s);
 		        return s;
 		    }
-		    // Pasang area klik tanpa gambar. Tombol asli tetap menjadi satu-satunya visual.
+		    // Efek simbol asli tetap bekerja karena event langsung pada objek tombol.
 		    function pasangAsli(obj, fn, area) {
 		        if (!obj) return false;
 		        if (obj._pecahanClick) obj.off("click",obj._pecahanClick);
+		        if (obj._handlerMusik) {
+		            obj.off("click",obj._handlerMusik);
+		            obj._handlerMusik=null;
+		        }
 		        if (area) {
 		            var hit=new createjs.Shape();
 		            hit.graphics.beginFill("#000").drawRect(area[0],area[1],area[2],area[3]);
-		            obj.hitArea=hit;
+		            obj.hitArea=hit; // lokal pada tombol, BUKAN objek di atas tombol
 		        }
 		        obj.mouseEnabled=true;
 		        obj.mouseChildren=false;
 		        obj.cursor="pointer";
 		        obj._pecahanClick=obj.on("click",fn);
+		        // ButtonHelper bawaan Animate mempertahankan state Over/Down.
+		        // Hanya simbol 1 frame mendapat efek kedut ringan dari kode.
+		        if(EFEK_KEDUT_JIKA_1_FRAME && obj.totalFrames===1 && (!area || area[0]<500) && !obj._pecahanKedut) {
+		            var sx=obj.scaleX, sy=obj.scaleY;
+		            function pulih(){obj.scaleX=sx;obj.scaleY=sy;}
+		            obj.on("mousedown",function(){
+		                obj.scaleX=sx*0.93;obj.scaleY=sy*0.93;
+		            });
+		            obj.on("pressup",pulih);
+		            obj.on("rollout",pulih);
+		            obj._pecahanKedut=true;
+		        }
 		        return true;
+		    }
+		    // Cari instance yang aktif di frame, termasuk simbol tanpa nama.
+		    function cariTombol(nama, pos, rect) {
+		        var obj=konten[nama];
+		        if(obj && obj.parent===konten && typeof obj.gotoAndStop==="function")return obj;
+		        var list=konten.children || [];
+		        for(var i=list.length-1;i>=0;i--){
+		            var c=list[i];
+		            if(c && c!==overlay && c.name===nama && typeof c.gotoAndStop==="function")return c;
+		        }
+		        var best=null,dist=Infinity;
+		        if(pos)list.forEach(function(c){
+		            if(!c || c===overlay || typeof c.gotoAndStop!=="function")return;
+		            var d=Math.pow(c.x-pos[0],2)+Math.pow(c.y-pos[1],2);
+		            if(d<dist){dist=d;best=c;}
+		        });
+		        if(best && dist<36*36)return best;
+		        // Cadangan untuk simbol yang diekspor dengan registration point berbeda.
+		        best=null;var bestScore=0;
+		        if(rect)list.forEach(function(c){
+		            if(!c || c===overlay || typeof c.gotoAndStop!=="function" || !c.getTransformedBounds)return;
+		            var b=c.getTransformedBounds();
+		            if(!b || b.width<=0 || b.height<=0)return;
+		            var w=Math.max(0,Math.min(b.x+b.width,rect[0]+rect[2])-Math.max(b.x,rect[0]));
+		            var h=Math.max(0,Math.min(b.y+b.height,rect[1]+rect[3])-Math.max(b.y,rect[1]));
+		            var skor=w*h/(b.width*b.height+rect[2]*rect[3]-w*h);
+		            if(skor>bestScore){bestScore=skor;best=c;}
+		        });
+		        if(bestScore>0.45)return best;
+		        // Properti instance telah dibuat dalam constructor, tetapi belum aktif.
+		        return (obj && typeof obj.gotoAndStop==="function")?obj:null;
+		    }
+		    function sambung(nama,pos,batas,fallback,fn){
+		        var obj=cariTombol(nama,pos,fallback);
+		        if(obj) return pasangAsli(obj,fn,batas);
+		        // Tidak menutup tombol yang berhasil ditemukan dengan overlay.
+		        // Hanya cadangan untuk instance yang tidak ditemukan pada FLA yang berubah.
+		        console.warn("Tombol "+nama+" tidak ditemukan. Pakai area klik cadangan; beri Instance Name "+nama+" untuk efek asli.");
+		        if(fallback)klik(fallback,fn);
+		        return false;
 		    }
 		    function link(url) {
 		        window.open(url, "_blank", "noopener,noreferrer");
@@ -2093,11 +2216,35 @@ if (reversed == null) { reversed = false; }
 		        [80,479,432,136], [630,479,433,154], [1172,479,432,154]
 		    ];
 		    var panah = {
-		        21:[1449,104,130,92], 22:[1418,115,130,109],
-		        23:[1425,118,130,109], 24:[1402,100,124,104],
-		        25:[1479,105,133,104], 26:[1425,98,142,142],
+		        21:[1449,97,130,109], 22:[1418,115,130,109],
+		        23:[1425,118,130,109], 24:[1402,92,124,124],
+		        25:[1479,98,133,116], 26:[1425,98,142,142],
 		        27:[1440,10,168,162]
 		    };
+		
+		    // Titik registrasi simbol pada versi RECOVER, urut home, cp, materi, soal, profil.
+		    var menuNama=["home","cp","materi","soal","profil"];
+		    var menuBatas=[[-295,-88,2793,710],[-174,-91,1442,481],
+		        [-75,-86,1358,453],[-75,-78,1364,455],[-75,-78,1387,463]];
+		    var menuPos={
+		      1:[[144.65,729.65],[447.4,737.2],[750.85,737.25],[1062.85,734.95],[1382.85,734.8]],
+		      10:[[113.6,727.65],[421.55,735.2],[738.4,735.25],[1056,732.95],[1373.65,732.75]],
+		      20:[[116,691.35],[412.65,697.1],[715.3,697.15],[1035.95,697.4],[1337.9,694.3]],
+		      21:[[132.15,742.5],[426.15,750.05],[718.05,750.1],[1027.75,747.8],[1319.2,747.65]],
+		      26:[[158.15,724.25],[449.3,731.8],[722.5,731.85],[1044.65,729.55],[1351.8,729.4]],
+		      27:[[50.8,689.25],[359.7,698.9],[676.95,699],[1004.5,696.05],[1335.7,695.8]],
+		      28:[[147.55,736.65],[441.3,743.35],[746.55,743.45],[1051.5,741.35],[1360.7,741.25]],
+		      29:[[147.55,751],[441.3,758.2],[746.55,758.3],[1051.5,756.05],[1360.7,755.95]]
+		    };
+		    var namaTopik=["mengenalpecahan","pecahansenilai","membandingkan","penjumlahan","perkalian","penerapan"];
+		    var posTopik=[[295.75,298.55],[846.5,298.65],[1371,298.65],[295.75,546.8],[851.4,546.75],[1387.95,548.6]];
+		    var batasTopik=[[-200,-40,400,80],[-188,-40,376,81],[-189,-40,378,81],
+		        [-192,-40,384,81],[-192,-40,384,81],[-191,-40,383,81]];
+		    var posPanah={21:[831.3,414.8],22:[1483.05,169.5],23:[1490.05,172.5],
+		        24:[1463.8,153.8],25:[1545.55,156.1],26:[1400.3,168.35],27:[1523.9,91.4]};
+		    var batasPanah={21:[617.7,-317.8,131,110],22:[-65.1,-54.5,131,110],
+		        23:[-65.1,-54.5,131,110],24:[-61.8,-61.8,124,124],
+		        25:[-66.6,-58.1,134,117],26:[34,-61,119,123],27:[-74,-72,149,145]};
 		
 		    // 4. EVALUASI: klik pada gambar opsi A/B/C yang sudah ada.
 		    var opsi = {
@@ -2105,21 +2252,21 @@ if (reversed == null) { reversed = false; }
 		        31:[[123,254,814,73],[123,373,814,73],[123,478,814,73]],
 		        32:[[75,287,1055,101],[75,407,1055,100],[75,528,1055,101]],
 		        33:[[56,251,1000,100],[56,370,1000,100],[56,497,1000,100]],
-		        34:[[56,220,1000,100],[56,350,1000,100],[55,480,1000,100]],
-		        35:[[56,220,1000,100],[56,350,1000,100],[55,480,1000,100]],
+		        34:[[84,205,1000,100],[84,335,1000,100],[83,465,1000,100]],
+		        35:[[56,241,1000,100],[56,359,1000,100],[56,480,1000,100]],
 		        36:[[56,241,1000,100],[56,359,1000,100],[56,480,1000,100]],
 		        37:[[56,290,1000,100],[56,395,1000,100],[56,508,1000,100]]
 		    };
+		    // Posisi area tombol Lanjut terbaru (sesuai matriks pada simbol asli).
 		    var lanjut = {
-		        32:[710,628,293,93],33:[677,626,294,93],
-		        34:[677,606,294,93],35:[677,606,294,93],
+		        30:[686,579,295,93],31:[691,578,295,94],
+		        32:[710,628,294,93],33:[677,626,294,93],
+		        34:[705,591,295,94],35:[650,619,294,93],
 		        36:[650,619,294,93],37:[677,623,294,93]
 		    };
-		    // Frame 30 dan 31 tidak memiliki tombol Lanjut di FLA sumber.
-		    // Jika tidak ada tombol asli bernama lanjut1/lanjut2, klik jawaban langsung lanjut.
-		    // Tidak ada tombol visual baru yang digambar.
+		    // RECOVER: lanjut1 sampai lanjut7 sudah bernama; lanjut8 belum bernama.
+		    // Semua soal wajib memilih jawaban sebelum klik Lanjut.
 		    function buka(frame) {
-		        halaman = frame;
 		        overlay.removeAllChildren();
 		        // CreateJS menggunakan nomor frame mulai dari nol.
 		        konten.gotoAndStop(frame - 1);
@@ -2127,27 +2274,35 @@ if (reversed == null) { reversed = false; }
 		        if (overlay.parent !== konten) konten.addChild(overlay);
 		        konten.setChildIndex(overlay, konten.numChildren-1);
 		
-		        var menu = posisiMenu[frame] || (frame < 26 ? posisiMenu[21] : posisiMenu[29]);
+		        var tipe=posisiMenu[frame]?frame:(frame<26?21:29);
+		        var menu=posisiMenu[tipe];
 		        tujuanMenu.forEach(function(tujuan,i){
-		            klik([menu.x[i],menu.y,menu.w,menu.h],function(){buka(tujuan);});
+		            sambung(menuNama[i],menuPos[tipe][i],menuBatas[i],
+		                [menu.x[i],menu.y,menu.w,menu.h],function(){buka(tujuan);});
 		        });
 		
 		        if (frame === 10) {
-		            klik([1428,87,215,234], function(){buka(20);});
+		            sambung("btn_next",[1534.75,203.65],[-212,-91,124,127],
+		                [1270,82,165,175],function(){buka(20);});
 		        } else if (frame === 20) {
-		            topik.forEach(function(a,i){klik(a,function(){buka(21+i);});});
+		            topik.forEach(function(a,i){
+		                sambung(namaTopik[i],posTopik[i],batasTopik[i],a,function(){buka(21+i);});
+		            });
 		        } else if (panah[frame]) {
-		            klik(panah[frame],function(){buka(frame+1);});
+		            sambung("next"+(frame-20),posPanah[frame],batasPanah[frame],panah[frame],
+		                function(){buka(frame+1);});
 		            if (frame === 27) {
-		                klik([502,160,640,315],function(){link(LINK_VIDEO);});
+		                sambung("tonton",[822.2,318.65],[-230.3,-115.15,461,231],
+		                    [502,160,640,315],function(){link(LINK_VIDEO);});
 		            }
 		        } else if (frame === 28) {
-		            // Tombol Mulai Game dan QR Code memakai URL yang sama.
-		            klik([638,502,416,138], function(){link(LINK_GAME);});
-		            klik([701,191,287,287], function(){link(LINK_GAME);});
-		            // Untuk evaluasi, gunakan tombol SOAL / EVALUASI AKHIR asli di menu bawah.
+		            sambung("mulaigame",[845.6,571.2],[-207.6,-69.2,416,139],
+		                [638,502,416,138],function(){link(LINK_GAME);});
+		            // QR tetap gambar biasa, sehingga memakai area klik transparan.
+		            klik([701,191,287,287],function(){link(LINK_GAME);});
 		        } else if (frame === 29) {
-		            klik([1260,112,326,110],mulaiEvaluasi);
+		            sambung("mulai",[1422.75,167.25],[-163,-55,326,110],
+		                [1260,112,326,110],mulaiEvaluasi);
 		        } else if (frameSoal.indexOf(frame) !== -1) {
 		            tampilSoal(frameSoal.indexOf(frame));
 		        } else if (frame === 38) {
@@ -2164,14 +2319,11 @@ if (reversed == null) { reversed = false; }
 		        var frame=frameSoal[i];
 		        var pilihan=jawaban[i] || "";
 		        var daftar=opsi[frame], aLanjut=lanjut[frame];
-		        // Gunakan tombol lanjut asli jika sudah ditambahkan pada soal 1 atau 2.
-		        var lanjutAwal = frame===30 ? konten.lanjut1 : (frame===31 ? konten.lanjut2 : null);
-		        var otomatis=!aLanjut && !lanjutAwal;
 		        var bingkai=new createjs.Shape(); // hanya garis penanda jawaban, bukan tombol
 		        bingkai.mouseEnabled=false;
 		        overlay.addChild(bingkai);
 		        function simpan() {
-		            if(!pilihan)return;
+		            if(konten.currentFrame!==frame-1 || !pilihan)return;
 		            jawaban[i]=pilihan;
 		            buka(i===frameSoal.length-1?38:frameSoal[i+1]);
 		        }
@@ -2185,11 +2337,10 @@ if (reversed == null) { reversed = false; }
 		        daftar.forEach(function(a,j){
 		            klik(a,function(){
 		                pilih(j);
-		                if(otomatis)simpan();
 		            });
 		        });
-		        if(aLanjut)klik(aLanjut,simpan);
-		        else if(lanjutAwal)pasangAsli(lanjutAwal,simpan);
+		        sambung("lanjut"+(i+1),[aLanjut[0]+146.8,aLanjut[1]+46.4],
+		            [-147,-47,295,94],aLanjut,simpan);
 		        if(pilihan)pilih("ABC".indexOf(pilihan));
 		    }
 		
@@ -2287,6 +2438,14 @@ if (reversed == null) { reversed = false; }
 		            siapMusik=true;
 		            updateMusik();
 		        }
+		        // Hapus listener lama bila layer Actions_Musik belum dikosongkan.
+		        [setting,panel.btnMusikOn,panel.btnMusikOff,
+		         panel.btnVolumeMinus,panel.btnVolumePlus].forEach(function(obj){
+		            if(obj && obj._handlerMusik){
+		                obj.off("click",obj._handlerMusik);
+		                obj._handlerMusik=null;
+		            }
+		        });
 		        panel.visible=panelTerbuka;
 		    }
 		
@@ -2294,152 +2453,21 @@ if (reversed == null) { reversed = false; }
 		    // Anak MovieClip tetap bisa diakses walaupun Scene 1 berhenti.
 		    pasangMusik();
 		    root.on("tick",pasangMusik);
-		    // 6. MULAI DARI HOME
+		    // 6. Aktifkan deteksi hover agar keadaan Over/Down pada Button asli bekerja.
+		    function aktifkanHover(){
+		        var stage=root.getStage?root.getStage():root.stage;
+		        if(stage && stage!==stageAktif && stage.enableMouseOver){
+		            stage.enableMouseOver(20);
+		            stageAktif=stage;
+		        }
+		    }
+		    root.on("tick",aktifkanHover);
+		    aktifkanHover();
+		
+		    // 7. MULAI DARI HOME
 		    buka(1);
 		    pasangMusik();
 		}(this));
-		var rootMusik = this;
-		var panel = this.mcPanelMusik;
-		
-		// Inisialisasi musik
-		if (!window.misiMusik) {
-		
-		    window.misiMusik = {
-		        audio: null,
-		        volume: 0.3
-		    };
-		
-		    createjs.Sound.registerSound(
-		        "sounds/bgm.mp3",
-		        "bgmMisi"
-		    );
-		}
-		
-		var musik = window.misiMusik;
-		
-		// Sembunyikan panel saat awal
-		panel.visible = false;
-		
-		// Update teks volume
-		function updateVolume() {
-		
-		    panel.txtVolume.text =
-		        Math.round(musik.volume * 100) + "%";
-		}
-		
-		// Membuka dan menutup panel
-		function bukaSetting() {
-		
-		    panel.visible = !panel.visible;
-		
-		    updateVolume();
-		}
-		
-		// Menghidupkan musik
-		function musikOn() {
-		
-		    if (!createjs.Sound.loadComplete("bgmMisi")) {
-		        console.log("Musik masih dimuat.");
-		        return;
-		    }
-		
-		    if (musik.audio &&
-		        musik.audio.playState ===
-		        createjs.Sound.PLAY_SUCCEEDED) {
-		
-		        musik.audio.paused = false;
-		
-		    } else {
-		
-		        musik.audio = createjs.Sound.play(
-		            "bgmMisi",
-		            {
-		                loop: -1,
-		                volume: musik.volume
-		            }
-		        );
-		    }
-		}
-		
-		// Mematikan sementara musik
-		function musikOff() {
-		
-		    if (musik.audio) {
-		        musik.audio.paused = true;
-		    }
-		}
-		
-		// Mengurangi volume
-		function volumeMinus() {
-		
-		    musik.volume = Math.max(
-		        0, musik.volume - 0.1
-		    );
-		
-		    if (musik.audio) {
-		        musik.audio.volume = musik.volume;
-		    }
-		
-		    updateVolume();
-		}
-		
-		// Menambah volume
-		function volumePlus() {
-		
-		    musik.volume = Math.min(
-		        1, musik.volume + 0.1
-		    );
-		
-		    if (musik.audio) {
-		        musik.audio.volume = musik.volume;
-		    }
-		
-		    updateVolume();
-		}
-		
-		// Mencegah event berulang
-		function pasangTombol(tombol, fungsi) {
-		
-		    if (tombol._handlerMusik) {
-		        tombol.off(
-		            "click",
-		            tombol._handlerMusik
-		        );
-		    }
-		
-		    tombol._handlerMusik =
-		        tombol.on("click", fungsi);
-		}
-		
-		// Tombol utama pengaturan
-		pasangTombol(
-		    this.btnSetting,
-		    bukaSetting
-		);
-		
-		// Tombol di dalam panel
-		pasangTombol(
-		    panel.btnMusikOn,
-		    musikOn
-		);
-		
-		pasangTombol(
-		    panel.btnMusikOff,
-		    musikOff
-		);
-		
-		pasangTombol(
-		    panel.btnVolumeMinus,
-		    volumeMinus
-		);
-		
-		pasangTombol(
-		    panel.btnVolumePlus,
-		    volumePlus
-		);
-		
-		// Volume awal
-		updateVolume();
 	}
 
 	// actions tween:
@@ -2463,14 +2491,14 @@ if (reversed == null) { reversed = false; }
 	// Layer_1
 	this.konten = new lib.konten();
 	this.konten.name = "konten";
-	this.konten.setTransform(488.75,197.35,0.7673,0.6806,0,0,0,640,290);
+	this.konten.setTransform(488.75,205.35,0.7673,0.6806,0,0,0,640,290);
 
 	this.timeline.addTween(cjs.Tween.get(this.konten).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(640,290,640,300);
+p.nominalBounds = new cjs.Rectangle(640,297.5,640,300.5);
 // library properties:
 lib.properties = {
 	id: '351E19744208714A9420E1FFC8FA99AB',
@@ -2480,40 +2508,41 @@ lib.properties = {
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/CachedBmp_44.png?1798126271831", id:"CachedBmp_44"},
-		{src:"images/CachedBmp_40.png?1798126271831", id:"CachedBmp_40"},
-		{src:"images/CachedBmp_42.png?1798126271831", id:"CachedBmp_42"},
-		{src:"images/CachedBmp_34.png?1798126271831", id:"CachedBmp_34"},
-		{src:"images/CachedBmp_29.png?1798126271831", id:"CachedBmp_29"},
-		{src:"images/CachedBmp_14.png?1798126271831", id:"CachedBmp_14"},
-		{src:"images/CachedBmp_3.png?1798126271831", id:"CachedBmp_3"},
-		{src:"images/CachedBmp_2.png?1798126271831", id:"CachedBmp_2"},
-		{src:"images/CachedBmp_1.png?1798126271831", id:"CachedBmp_1"},
-		{src:"images/Bitmap40.png?1798126271831", id:"Bitmap40"},
-		{src:"images/Bitmap42.png?1798126271831", id:"Bitmap42"},
-		{src:"images/Bitmap56.png?1798126271831", id:"Bitmap56"},
-		{src:"images/NextIconPNG1.png?1798126271831", id:"NextIconPNG1"},
-		{src:"images/tombolCP.png?1798126271831", id:"tombolCP"},
-		{src:"images/tombolhome.png?1798126271831", id:"tombolhome"},
-		{src:"images/tombolmateri.png?1798126271831", id:"tombolmateri"},
-		{src:"images/tombolpengembang.png?1798126271831", id:"tombolpengembang"},
-		{src:"images/tombolsoal.png?1798126271831", id:"tombolsoal"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_1.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_1"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_2.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_2"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_3.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_3"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_4.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_4"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_5.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_5"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_6.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_6"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_7.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_7"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_8.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_8"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_9.png?1798126271742", id:"Mengenal pecahan di Kudus_atlas_9"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_10.png?1798126271743", id:"Mengenal pecahan di Kudus_atlas_10"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_11.png?1798126271743", id:"Mengenal pecahan di Kudus_atlas_11"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_12.png?1798126271743", id:"Mengenal pecahan di Kudus_atlas_12"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_13.png?1798126271743", id:"Mengenal pecahan di Kudus_atlas_13"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_14.png?1798126271743", id:"Mengenal pecahan di Kudus_atlas_14"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_15.png?1798126271743", id:"Mengenal pecahan di Kudus_atlas_15"},
-		{src:"images/Mengenal pecahan di Kudus_atlas_16.png?1798126271743", id:"Mengenal pecahan di Kudus_atlas_16"}
+		{src:"images/CachedBmp_49.png", id:"CachedBmp_49"},
+		{src:"images/CachedBmp_45.png", id:"CachedBmp_45"},
+		{src:"images/CachedBmp_47.png", id:"CachedBmp_47"},
+		{src:"images/CachedBmp_39.png", id:"CachedBmp_39"},
+		{src:"images/CachedBmp_34.png", id:"CachedBmp_34"},
+		{src:"images/CachedBmp_29.png", id:"CachedBmp_29"},
+		{src:"images/CachedBmp_14.png", id:"CachedBmp_14"},
+		{src:"images/CachedBmp_3.png", id:"CachedBmp_3"},
+		{src:"images/CachedBmp_2.png", id:"CachedBmp_2"},
+		{src:"images/CachedBmp_1.png", id:"CachedBmp_1"},
+		{src:"images/Bitmap40.png", id:"Bitmap40"},
+		{src:"images/Bitmap42.png", id:"Bitmap42"},
+		{src:"images/Bitmap56.png", id:"Bitmap56"},
+		{src:"images/NextIconPNG1.png", id:"NextIconPNG1"},
+		{src:"images/tombolCP.png", id:"tombolCP"},
+		{src:"images/tombolhome.png", id:"tombolhome"},
+		{src:"images/tombolmateri.png", id:"tombolmateri"},
+		{src:"images/tombolpengembang.png", id:"tombolpengembang"},
+		{src:"images/tombolsoal.png", id:"tombolsoal"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_1.png", id:"Mengenal pecahan di Kudus_atlas_1"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_2.png", id:"Mengenal pecahan di Kudus_atlas_2"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_3.png", id:"Mengenal pecahan di Kudus_atlas_3"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_4.png", id:"Mengenal pecahan di Kudus_atlas_4"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_5.png", id:"Mengenal pecahan di Kudus_atlas_5"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_6.png", id:"Mengenal pecahan di Kudus_atlas_6"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_7.png", id:"Mengenal pecahan di Kudus_atlas_7"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_8.png", id:"Mengenal pecahan di Kudus_atlas_8"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_9.png", id:"Mengenal pecahan di Kudus_atlas_9"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_10.png", id:"Mengenal pecahan di Kudus_atlas_10"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_11.png", id:"Mengenal pecahan di Kudus_atlas_11"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_12.png", id:"Mengenal pecahan di Kudus_atlas_12"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_13.png", id:"Mengenal pecahan di Kudus_atlas_13"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_14.png", id:"Mengenal pecahan di Kudus_atlas_14"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_15.png", id:"Mengenal pecahan di Kudus_atlas_15"},
+		{src:"images/Mengenal pecahan di Kudus_atlas_16.png", id:"Mengenal pecahan di Kudus_atlas_16"}
 	],
 	preloads: []
 };
